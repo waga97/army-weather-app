@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "AA Weather",
+    "slug": "army-weather-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "userInterfaceStyle": "dark",
+    "icon": "assets/images/weather-icon.png",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "web": {
+      "bundler": "metro"
+    },
+    "ios": {
+      "bundleIdentifier": "com.anonymous.army-weather-app"
+    },
+    "android": {
+      "package": "com.anonymous.armyweatherapp",
+      "adaptiveIcon": {
+        "foregroundImage": "assets/images/weather-icon.png",
+        "backgroundColor": "#000000"
+      }
+    }
+  }
+}
