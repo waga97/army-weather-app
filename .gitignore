@@ -4,31 +4,78 @@ node_modules/
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+.pnpm-store/
 
 # Expo
 .expo/
 .expo-shared/
 web-build/
+dist/
+
+# Build artifacts
+build/
+*.xcarchive
+*.ipa
+*.apk
+*.aab
 
 # Env
 .env
-.env.*.local
+.env.*
+!.env.example
 
-# OS + editor
+# OS
 .DS_Store
+Thumbs.db
+
+# Editor
 .idea/
 .vscode/
 *.iml
+*.swp
+*.swo
+*~
 
 # Android
 android/.gradle/
+android/.idea/
 android/local.properties
 android/app/build/
 android/build/
+android/captures/
 *.keystore
+!debug.keystore
 
 # iOS
 ios/Pods/
 ios/build/
 ios/DerivedData/
+ios/.xcode.env.local
 *.xcuserstate
+*.xcuserdatad
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# CocoaPods (keep Podfile.lock for reproducible builds)
+# ios/Pods/ already listed above
+
+# Metro
+.metro-health-check*
+
+# Testing
+coverage/
+.jest/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

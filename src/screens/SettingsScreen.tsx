@@ -440,7 +440,8 @@ const createStyles = (colors: ThemeColors) =>
     fontFamily: fontFamilies.regular,
     color: colors.text,
     fontSize: 12,
-    letterSpacing: 1.5
+    letterSpacing: 1.5,
+    paddingVertical: spacing.sm
   },
   addButton: {
     backgroundColor: colors.panelDeep,

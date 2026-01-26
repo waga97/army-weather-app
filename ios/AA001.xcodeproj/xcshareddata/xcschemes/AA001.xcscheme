@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "CommandCenterWeather.app"
-               BlueprintName = "CommandCenterWeather"
-               ReferencedContainer = "container:CommandCenterWeather.xcodeproj">
+               BuildableName = "AA001.app"
+               BlueprintName = "AA001"
+               ReferencedContainer = "container:AA001.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "CommandCenterWeatherTests.xctest"
-               BlueprintName = "CommandCenterWeatherTests"
-               ReferencedContainer = "container:CommandCenterWeather.xcodeproj">
+               BuildableName = "AA001Tests.xctest"
+               BlueprintName = "AA001Tests"
+               ReferencedContainer = "container:AA001.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "CommandCenterWeather.app"
-            BlueprintName = "CommandCenterWeather"
-            ReferencedContainer = "container:CommandCenterWeather.xcodeproj">
+            BuildableName = "AA001.app"
+            BlueprintName = "AA001"
+            ReferencedContainer = "container:AA001.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "CommandCenterWeather.app"
-            BlueprintName = "CommandCenterWeather"
-            ReferencedContainer = "container:CommandCenterWeather.xcodeproj">
+            BuildableName = "AA001.app"
+            BlueprintName = "AA001"
+            ReferencedContainer = "container:AA001.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
